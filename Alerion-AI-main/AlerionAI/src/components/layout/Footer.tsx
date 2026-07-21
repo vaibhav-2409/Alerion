@@ -15,7 +15,7 @@ export const Footer = () => {
                         Terms
                     </a>
                     <a
-                        href="https://github.com/DevanshBehl/Alerion-AI"
+                        href="https://github.com/vaibhav-2409/Alerion"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-sm text-text-muted hover:text-text-primary transition-colors"

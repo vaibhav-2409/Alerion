@@ -271,7 +271,7 @@ alerion-ai/
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/DevanshBehl/Alerion-AI.git
+git clone https://github.com/vaibhav-2409/Alerion.git
 cd Alerion-AI
 ```
 
@@ -794,7 +794,7 @@ This project is developed by the **Alerion AI Team** for distributed systems & A
 
 <div align="center">
 
-**Built with ❤️ by [Devansh Behl](https://github.com/DevanshBehl)**
+**Built with ❤️ by [Vaibhav Sharma](https://github.com/vaibhav-2409)**
 
 *Distributed Systems & AI Engineering*
 

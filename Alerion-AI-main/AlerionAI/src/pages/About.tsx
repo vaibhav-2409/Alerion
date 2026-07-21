@@ -3,7 +3,7 @@ import { Card } from '../components/ui/Card';
 
 const TEAM = [
     {
-        name: 'Devansh Behl',
+        name: 'Vaibhav Sharma',
         role: 'Lead Full Stack Engineer',
         bio: 'Computer Science student at Vellore Institute of Technology. Architecting scalable distributed systems and realtime interfaces.',
         focus: 'System Architecture',
